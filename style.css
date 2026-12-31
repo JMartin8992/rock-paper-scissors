@@ -1,6 +1,105 @@
 * {
     box-sizing: border-box;
 }
+body {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    margin: 0 auto;
+    background-color: crimson;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 2px 2px 3px rgb(190, 220, 20);
+}
+.container h1 {
+    color: white;
+    text-decoration: underline;
+    text-align: center;
+}
+.container h4 {
+    text-align: center;
+    color:rgb(209, 209, 209);
+    font-weight: bold;
+}
+#scoreBoard {
+    text-align: center;
+    font-size: 1.3rem;
+}
+#humanScore{
+    display: inline-block;
+    background-color: blue;
+    padding: .47rem;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+}
+#computerScore {
+    display: inline-block;
+    background-color: blue;
+    padding: .47rem;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+}
+#choices button {
+    margin: .5rem 0;
+    padding: 1rem;
+    border: 2px solid red;
+    background-color: white;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: .3s ease;
+}
+#choices button i {
+    color: gold;
+}
+#choices:focus-visible,
+button:focus-visible {
+  outline: 2px solid #1404f1;
+  outline-offset: 1px;
+}
+#choices button:hover {
+    color: white;
+    background-color: blue;
+}
+#resultsPanel {
+    background-color: rgb(179, 177, 177);
+    padding: .5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid whitesmoke;
+    border-radius: 12px;
+}
+#resultsPanel p {
+    margin: 0;
+    color: rgb(0, 0, 0);
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+#resultsPanel h5 {
+    background-color: rgb(43, 245, 43);
+    padding: 5px;
+    border-radius: 12px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 10px;
+}
+#resetBtn {
+    padding: .5rem;
+    border: 2px solid red;
+    background-color: white;
+    border-radius: 12px;
+    font-weight: bold;
+}
+#resetBtn:hover {
+    color: rgb(0, 0, 0);
+    background-color: darkred;
+}
 
 
 
@@ -14,6 +113,7 @@
 
 /* 
 git add .
-git commit -m "finished the html"
+git commit -m "finished styling"
 git push
+
 */
