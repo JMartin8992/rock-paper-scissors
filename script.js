@@ -11,29 +11,27 @@ let resetBtn = document.getElementById("resetBtn");
 const choice = ["ROCK", "PAPER", "SCISSORS"];
 
 rockBtn.addEventListener("click", function(){
-
-    console.log("You have clicked the ROCK COMPUTER PICKED: " + computerChoice);
+        playRound(userChoice);
 });
 scissorBtn.addEventListener("click", function(){
-    console.log("You have clicked the choice");
+    playRound(userChoice);
 });
 
 paperBtn.addEventListener("click", function(){
-    console.log("You have clicked the choice");
+    playRound(userChoice);
 });
 
-function playAround(userChoice){
+function playRound(userChoice){
     let randomNumber = Math.floor(Math.random() * 3);
     let computerChoice = choice[randomNumber];
-}
 
-// if(randomNumber === 0) {
-    
-//     console.log(choice[0]);
-// }
-// else if(randomNumber === 1){
-//     console.log(choice[1]);
-// }
-// else {
-//     console.log(choice[2]);
-// }
+    if(userChoice === rockBtn) {
+        console.log("You have clicked the ROCK Computer picked: " + computerChoice);
+    }
+    else if(userChoice === paperBtn){
+        console.log("You have clicked the PAPER Computer picked: " + computerChoice);
+    }
+    else {
+        console.log("You have clicked the SCISSOR Computer picked: " + computerChoice);
+    }
+}
