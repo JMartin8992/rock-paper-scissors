@@ -5,9 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ROCK PAPER SCISSORS</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
-    
+    <h1>Rock Paper Scissors</h1>
+
+    <h4>Score Board</h4>
+    <div id="scoreBoard">
+        <span><i class="fa-solid fa-user"></i>You: 2</span>
+        <span><i class="fa-solid fa-robot"></i> Computer: 3</span>
+    </div>
+    <div id="choices">
+        <button id="rockBtn"><i class="fa-solid fa-hand-back-fist"></i> ROCK</button>
+        <button id="paperBtn"><i class="fa-solid fa-hand"></i> PAPER</button>
+        <button id="scissorBtn"><i class="fa-solid fa-hand-scissors"></i> SCISSOR</button>
+    </div>
+    <div id="resultsP">
+        <p>You picked Paper, Computer picked Rocked</p>
+        <h5>You win!!</h5>
+        <button id="resetBtn">Reset Score</button>
+    </div>    
 
 
     <script src="script.js"></script>
