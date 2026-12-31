@@ -16,9 +16,9 @@
             <span id="computerScore" ><i class="fa-solid fa-robot"></i> Computer: 3</span>
         </div>
         <div id="choices">
-            <button id="rockBtn"><i class="fa-solid fa-hand-back-fist"></i> ROCK</button>
-            <button id="paperBtn"><i class="fa-solid fa-hand"></i> PAPER</button>
-            <button id="scissorBtn"><i class="fa-solid fa-hand-scissors"></i> SCISSOR</button>
+            <button id="rockBtn" class="choiceBtns"><i class="fa-solid fa-hand-back-fist"></i> ROCK</button>
+            <button class="choiceBtns" id="paperBtn"><i class="fa-solid fa-hand"></i> PAPER</button>
+            <button class="choiceBtns" id="scissorBtn"><i class="fa-solid fa-hand-scissors"></i> SCISSOR</button>
         </div>
         <div id="resultsPanel">
             <p>You picked Paper, Computer picked Rocked</p>
@@ -31,3 +31,15 @@
     <script src="script.js"></script>
 </body>
 </html>
+
+<!-- Only one thing differs between the buttons: what you picked. That's a job for a function with a parameter.
+
+Your task:
+
+Write function playRound(userChoice) { ... }.
+Move the two random lines and the console.log into it, and include userChoice in the message.
+Each of the three listeners then does just one thing: call playRound with its own word.
+
+Spell those words exactly as in your array, "ROCK", "PAPER", "SCISSORS", because you'll be comparing them soon.
+
+Predict: if you click Paper, what does userChoice hold inside the function? Send me the code and what printed. 👷 -->
