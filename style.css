@@ -6,6 +6,7 @@ body {
     display: flex;
     align-items: center;
     min-height: 100vh;
+    flex-direction: column;
     background-image: url(host2.jpg);
     background-position: center;
     background-size: cover;
@@ -13,7 +14,7 @@ body {
     background-attachment: fixed;
 }
 .container {
-    margin: 0 auto;
+    margin: auto;
     background-color: crimson;
     padding: 2rem;
     border-radius: 12px;
@@ -106,19 +107,19 @@ button:focus-visible {
     color: rgb(0, 0, 0);
     background-color: darkred;
 }
+footer {
+    background-color: crimson;
+    margin-top: auto;
+    align-self: stretch;
+}
+footer p {
+    text-align: center;
+    color: white;
+
+}
 
 
 
 
 
 
-
-
-
-
-
-/* 
-git add .
-git commit -m "added readme"
-git push
-*/
