@@ -34,7 +34,7 @@ body {
     text-align: center;
     font-size: 1.3rem;
 }
-#humanScore{
+.HS{
     display: inline-block;
     background-color: blue;
     padding: .47rem;
@@ -42,7 +42,7 @@ body {
     color: white;
     font-weight: bold;
 }
-#computerScore {
+.CS {
     display: inline-block;
     background-color: rgb(56, 56, 56);
     padding: .47rem;
@@ -119,6 +119,6 @@ button:focus-visible {
 
 /* 
 git add .
-git commit -m "moved the choice and results actions to screen"
+git commit -m "added the reset buttons and the score board too"
 git push
 */
