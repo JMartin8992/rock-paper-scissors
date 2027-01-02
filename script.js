@@ -7,8 +7,11 @@ let scissorBtn = document.getElementById("scissorBtn");
 let paperBtn = document.getElementById("paperBtn");
 let resultsPanel = document.getElementById("resultsPanel");
 let resetBtn = document.getElementById("resetBtn");
-let resultsParagraph = document.getElementById("resultsParagraphs");
+let resultsParagraph = document.getElementById("resultsParagraph");
 let resultsHeader = document.getElementById("resultsHeader");
+resultsParagraph.textContent = "";
+resultsHeader.textContent = "";
+resultsHeader.style.backgroundColor = "rgb(179, 177, 177)"
 
 const choice = ["ROCK", "PAPER", "SCISSORS"];
 
@@ -22,21 +25,21 @@ scissorBtn.addEventListener("click", function(){
 paperBtn.addEventListener("click", function(){
     playRound("PAPER");
 });
-resultsParagraph.textContent = "";
-resultsHeader.textContent = "";
 function playRound(userChoice){
     let randomNumber = Math.floor(Math.random() * 3);
     let computerChoice = choice[randomNumber];
 
-          console.log("You have clicked " + userChoice + ", Computer picked: " + computerChoice);
-    
     if(userChoice === computerChoice){
-        console.log("Draw");
+        resultsHeader.textContent = "DRAW";
+        resultsHeader.style.backgroundColor = "blue";
     }
     else if((userChoice === "ROCK" && computerChoice === "SCISSORS") || (userChoice === "PAPER" && computerChoice === "SCISSORS") || (userChoice === "SCISSORS" && computerChoice === "ROCK")) {
-        console.log("You win!");
+        resultsHeader.textContent = "You win!";
+        resultsParagraph.textContent = "You have clicked " + userChoice + ", Computer picked: " + computerChoice;
+        resultsHeader.style.backgroundColor = " rgb(43, 245, 43)";
     }
     else {
-        console.log("Computer Win!!")
+        resultsHeader.textContent = "You lose, Computer wins";
+        resultsHeader.style.backgroundColor = "red";
     }
 }
