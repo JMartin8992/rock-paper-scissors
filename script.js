@@ -7,6 +7,8 @@ let scissorBtn = document.getElementById("scissorBtn");
 let paperBtn = document.getElementById("paperBtn");
 let resultsPanel = document.getElementById("resultsPanel");
 let resetBtn = document.getElementById("resetBtn");
+let resultsParagraph = document.getElementById("resultsParagraphs");
+let resultsHeader = document.getElementById("resultsHeader");
 
 const choice = ["ROCK", "PAPER", "SCISSORS"];
 
@@ -20,18 +22,21 @@ scissorBtn.addEventListener("click", function(){
 paperBtn.addEventListener("click", function(){
     playRound("PAPER");
 });
-
+resultsParagraph.textContent = "";
+resultsHeader.textContent = "";
 function playRound(userChoice){
     let randomNumber = Math.floor(Math.random() * 3);
     let computerChoice = choice[randomNumber];
 
-    // if(choice[randomNumber] === 0) {
-    //     console.log("You have clicked " + userChoice + ", Computer picked: " + computerChoice);
-    // }
-    // else if(choice[randomNumber] === 1){
-    //     console.log("You have clicked " + userChoice + ", Computer picked: " + computerChoice);
-    // }
-    // else {
           console.log("You have clicked " + userChoice + ", Computer picked: " + computerChoice);
-    // }
+    
+    if(userChoice === computerChoice){
+        console.log("Draw");
+    }
+    else if((userChoice === "ROCK" && computerChoice === "SCISSORS") || (userChoice === "PAPER" && computerChoice === "SCISSORS") || (userChoice === "SCISSORS" && computerChoice === "ROCK")) {
+        console.log("You win!");
+    }
+    else {
+        console.log("Computer Win!!")
+    }
 }
